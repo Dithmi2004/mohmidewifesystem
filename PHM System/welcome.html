@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOH Midwife System</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="welcome.css">
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-teal-600 shadow">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand font-bold" href="#">MOH Midwife System</a>
+
+    <!-- Right-side buttons -->
+    <div class="ms-auto d-flex align-items-center gap-2">
+      <a href="register.php" class="btn btn-warning fw-bold px-3 py-2 text-sm md:text-base">Register Now →</a>
+      <button class="btn btn-light text-teal-600 fw-bold d-none d-md-block signin-btn">Sign In</button>
+      <button class="btn btn-light text-teal-600 fw-bold d-block d-md-none text-sm px-2 py-1 signin-btn">Sign In</button>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero Section -->
+  <section class="text-center py-16 md:py-20 fade-in px-4">
+    <h1 class="text-3xl md:text-5xl font-bold mb-4">Immunization Management System</h1>
+    <p class="text-base md:text-xl text-gray-600 mb-6 max-w-2xl mx-auto">
+      A comprehensive digital solution for managing child immunization records, streamlining midwife workflows, and improving healthcare outcomes.
+    </p>
+    <button class="btn btn-success px-4 py-2 text-sm md:text-base signin-btn">Get Started →</button>
+  </section>
+
+  <!-- Features Section -->
+  <section class="py-12 md:py-16 bg-white px-4">
+    <div class="container">
+      <h2 class="text-2xl md:text-3xl font-bold text-center mb-12">Key Features</h2>
+      <div class="row g-4">
+        <!-- Feature Cards -->
+        <div class="col-12 col-md-6 col-lg-4 slide-up">
+          <div class="p-4 shadow rounded-lg bg-teal-50 h-100 hover:scale-105 transition-transform">
+            <h5 class="font-bold mb-2">Mother & Child Registration</h5>
+            <p class="text-sm md:text-base">Easily register and maintain comprehensive profiles for mothers and children, including medical history and contact information.</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 slide-up">
+          <div class="p-4 shadow rounded-lg bg-teal-50 h-100 hover:scale-105 transition-transform">
+            <h5 class="font-bold mb-2">Vaccination Scheduling</h5>
+            <p class="text-sm md:text-base">Manage immunization schedules, track due dates, and ensure timely administration of vaccines for optimal health outcomes.</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 slide-up">
+          <div class="p-4 shadow rounded-lg bg-teal-50 h-100 hover:scale-105 transition-transform">
+            <h5 class="font-bold mb-2">Reminders & Notifications</h5>
+            <p class="text-sm md:text-base">Automated alerts for upcoming vaccinations and follow-ups to reduce defaulter rates and improve immunization coverage.</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 slide-up">
+          <div class="p-4 shadow rounded-lg bg-teal-50 h-100 hover:scale-105 transition-transform">
+            <h5 class="font-bold mb-2">Reporting & Analytics</h5>
+            <p class="text-sm md:text-base">Generate comprehensive reports and visualize key metrics to monitor program performance and make data-driven decisions.</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 slide-up">
+          <div class="p-4 shadow rounded-lg bg-teal-50 h-100 hover:scale-105 transition-transform">
+            <h5 class="font-bold mb-2">Vaccine Management</h5>
+            <p class="text-sm md:text-base">Track vaccine inventory, monitor usage patterns, and ensure proper administration of different vaccine types and doses.</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 slide-up">
+          <div class="p-4 shadow rounded-lg bg-teal-50 h-100 hover:scale-105 transition-transform">
+            <h5 class="font-bold mb-2">Midwife Management</h5>
+            <p class="text-sm md:text-base">Assign areas to midwives, track their performance, and optimize resource allocation for effective healthcare delivery.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="bg-teal-600 text-white text-center py-12 md:py-16 fade-in px-4">
+    <h2 class="text-2xl md:text-3xl font-bold mb-4">Ready to Get Started?</h2>
+    <p class="text-base md:text-lg mb-6">Sign in to access the MOH Midwife Management System and start improving immunization coverage in your community.</p>
+    <a href="register.php" class="btn btn-warning fw-bold px-3 py-2 text-sm md:text-base">Register Now →</a>
+    <button class="btn btn-light text-teal-600 fw-bold px-3 py-2 text-sm md:text-base signin-btn">Sign In Now →</button>
+      <a href="addArea.php" class="btn btn-success fw-bold px-3 py-2 text-sm md:text-base">Add Areas</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-6 text-center text-sm md:text-base">
+    <p class="mb-0">© 2025 Medical Officer of Health. All rights reserved. <br> Developed by Prameesha Disanayaka </p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="welcome.js"></script>
+</body>
+</html>
